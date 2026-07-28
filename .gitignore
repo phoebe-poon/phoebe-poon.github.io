@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Node / build artifacts (none used currently, but harmless to ignore)
+node_modules/
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
