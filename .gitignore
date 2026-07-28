@@ -9,3 +9,6 @@ npm-debug.log*
 # Editor
 .vscode/
 .idea/
+
+# ZCode local session data
+.zcode/
